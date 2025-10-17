@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\STEM-1-11\\Documents\\Kristiqn11a\\Interface\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F9113659-6B99-4C46-9CA0-D668085AF16D}|..\\ZadachaPoint\\ZadachaPoint.csproj|c:\\users\\stem-1-11\\documents\\kristiqn11a\\zadachapoint\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9113659-6B99-4C46-9CA0-D668085AF16D}|..\\ZadachaPoint\\ZadachaPoint.csproj|c:\\users\\stem-1-11\\documents\\kristiqn11a\\zadachapoint\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9113659-6B99-4C46-9CA0-D668085AF16D}|..\\ZadachaPoint\\ZadachaPoint.csproj|c:\\users\\stem-1-11\\documents\\kristiqn11a\\zadachapoint\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9113659-6B99-4C46-9CA0-D668085AF16D}|..\\ZadachaPoint\\ZadachaPoint.csproj|c:\\users\\stem-1-11\\documents\\kristiqn11a\\zadachapoint\\iinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9113659-6B99-4C46-9CA0-D668085AF16D}|..\\ZadachaPoint\\ZadachaPoint.csproj|c:\\users\\stem-1-11\\documents\\kristiqn11a\\zadachapoint\\ipoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{430FE81C-61EE-4EF9-A152-1EFE7809D09D}|Interface.csproj|c:\\users\\stem-1-11\\documents\\kristiqn11a\\interface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{430FE81C-61EE-4EF9-A152-1EFE7809D09D}|Interface.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{430FE81C-61EE-4EF9-A152-1EFE7809D09D}|Interface.csproj|c:\\users\\stem-1-11\\documents\\kristiqn11a\\interface\\bird.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{430FE81C-61EE-4EF9-A152-1EFE7809D09D}|Interface.csproj|solutionrelative:bird.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{430FE81C-61EE-4EF9-A152-1EFE7809D09D}|Interface.csproj|c:\\users\\stem-1-11\\documents\\kristiqn11a\\interface\\human.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{430FE81C-61EE-4EF9-A152-1EFE7809D09D}|Interface.csproj|solutionrelative:human.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{430FE81C-61EE-4EF9-A152-1EFE7809D09D}|Interface.csproj|c:\\users\\stem-1-11\\documents\\kristiqn11a\\interface\\iname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{430FE81C-61EE-4EF9-A152-1EFE7809D09D}|Interface.csproj|solutionrelative:iname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{430FE81C-61EE-4EF9-A152-1EFE7809D09D}|Interface.csproj|c:\\users\\stem-1-11\\documents\\kristiqn11a\\interface\\ieat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{430FE81C-61EE-4EF9-A152-1EFE7809D09D}|Interface.csproj|solutionrelative:ieat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Circle.cs",
+              "DocumentMoniker": "C:\\Users\\STEM-1-11\\Documents\\Kristiqn11a\\ZadachaPoint\\Circle.cs",
+              "RelativeDocumentMoniker": "..\\ZadachaPoint\\Circle.cs",
+              "ToolTip": "C:\\Users\\STEM-1-11\\Documents\\Kristiqn11a\\ZadachaPoint\\Circle.cs",
+              "RelativeToolTip": "..\\ZadachaPoint\\Circle.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAzwB8AAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T07:20:29.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Point.cs",
+              "DocumentMoniker": "C:\\Users\\STEM-1-11\\Documents\\Kristiqn11a\\ZadachaPoint\\Point.cs",
+              "RelativeDocumentMoniker": "..\\ZadachaPoint\\Point.cs",
+              "ToolTip": "C:\\Users\\STEM-1-11\\Documents\\Kristiqn11a\\ZadachaPoint\\Point.cs",
+              "RelativeToolTip": "..\\ZadachaPoint\\Point.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T07:11:59.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IInfo.cs",
+              "DocumentMoniker": "C:\\Users\\STEM-1-11\\Documents\\Kristiqn11a\\ZadachaPoint\\IInfo.cs",
+              "RelativeDocumentMoniker": "..\\ZadachaPoint\\IInfo.cs",
+              "ToolTip": "C:\\Users\\STEM-1-11\\Documents\\Kristiqn11a\\ZadachaPoint\\IInfo.cs",
+              "RelativeToolTip": "..\\ZadachaPoint\\IInfo.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T07:10:42.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IPoint.cs",
+              "DocumentMoniker": "C:\\Users\\STEM-1-11\\Documents\\Kristiqn11a\\ZadachaPoint\\IPoint.cs",
+              "RelativeDocumentMoniker": "..\\ZadachaPoint\\IPoint.cs",
+              "ToolTip": "C:\\Users\\STEM-1-11\\Documents\\Kristiqn11a\\ZadachaPoint\\IPoint.cs",
+              "RelativeToolTip": "..\\ZadachaPoint\\IPoint.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T07:07:41.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\STEM-1-11\\Documents\\Kristiqn11a\\ZadachaPoint\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ZadachaPoint\\Program.cs",
+              "ToolTip": "C:\\Users\\STEM-1-11\\Documents\\Kristiqn11a\\ZadachaPoint\\Program.cs",
+              "RelativeToolTip": "..\\ZadachaPoint\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T07:05:37.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Bird.cs",
+              "DocumentMoniker": "C:\\Users\\STEM-1-11\\Documents\\Kristiqn11a\\Interface\\Bird.cs",
+              "RelativeDocumentMoniker": "Bird.cs",
+              "ToolTip": "C:\\Users\\STEM-1-11\\Documents\\Kristiqn11a\\Interface\\Bird.cs",
+              "RelativeToolTip": "Bird.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABMAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T06:38:39.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Human.cs",
+              "DocumentMoniker": "C:\\Users\\STEM-1-11\\Documents\\Kristiqn11a\\Interface\\Human.cs",
+              "RelativeDocumentMoniker": "Human.cs",
+              "ToolTip": "C:\\Users\\STEM-1-11\\Documents\\Kristiqn11a\\Interface\\Human.cs",
+              "RelativeToolTip": "Human.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABIAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T06:31:49.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IName.cs",
+              "DocumentMoniker": "C:\\Users\\STEM-1-11\\Documents\\Kristiqn11a\\Interface\\IName.cs",
+              "RelativeDocumentMoniker": "IName.cs",
+              "ToolTip": "C:\\Users\\STEM-1-11\\Documents\\Kristiqn11a\\Interface\\IName.cs",
+              "RelativeToolTip": "IName.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T06:30:54.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IEat.cs",
+              "DocumentMoniker": "C:\\Users\\STEM-1-11\\Documents\\Kristiqn11a\\Interface\\IEat.cs",
+              "RelativeDocumentMoniker": "IEat.cs",
+              "ToolTip": "C:\\Users\\STEM-1-11\\Documents\\Kristiqn11a\\Interface\\IEat.cs",
+              "RelativeToolTip": "IEat.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T06:21:42.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\STEM-1-11\\Documents\\Kristiqn11a\\Interface\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\STEM-1-11\\Documents\\Kristiqn11a\\Interface\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T06:10:46.32Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

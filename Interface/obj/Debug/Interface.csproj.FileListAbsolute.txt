@@ -1,0 +1,7 @@
+C:\Users\STEM-1-11\Documents\Kristiqn11a\Interface\bin\Debug\Interface.exe.config
+C:\Users\STEM-1-11\Documents\Kristiqn11a\Interface\bin\Debug\Interface.exe
+C:\Users\STEM-1-11\Documents\Kristiqn11a\Interface\bin\Debug\Interface.pdb
+C:\Users\STEM-1-11\Documents\Kristiqn11a\Interface\obj\Debug\Interface.csproj.AssemblyReference.cache
+C:\Users\STEM-1-11\Documents\Kristiqn11a\Interface\obj\Debug\Interface.csproj.CoreCompileInputs.cache
+C:\Users\STEM-1-11\Documents\Kristiqn11a\Interface\obj\Debug\Interface.exe
+C:\Users\STEM-1-11\Documents\Kristiqn11a\Interface\obj\Debug\Interface.pdb

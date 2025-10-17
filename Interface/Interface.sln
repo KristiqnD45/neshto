@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35122.118
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Interface", "Interface.csproj", "{430FE81C-61EE-4EF9-A152-1EFE7809D09D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZadachaPoint", "..\ZadachaPoint\ZadachaPoint.csproj", "{F9113659-6B99-4C46-9CA0-D668085AF16D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{430FE81C-61EE-4EF9-A152-1EFE7809D09D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{430FE81C-61EE-4EF9-A152-1EFE7809D09D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{430FE81C-61EE-4EF9-A152-1EFE7809D09D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{430FE81C-61EE-4EF9-A152-1EFE7809D09D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F9113659-6B99-4C46-9CA0-D668085AF16D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F9113659-6B99-4C46-9CA0-D668085AF16D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F9113659-6B99-4C46-9CA0-D668085AF16D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F9113659-6B99-4C46-9CA0-D668085AF16D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FDB8D911-D5F8-41BC-9334-B084AE688610}
+	EndGlobalSection
+EndGlobal
